@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 import { useEffect, useRef, useState } from "react";
 
 const eventData = {
-  guest: "Keluarga Besar Bidang PAUD, PNF, PTK",
+  guest: "Keluarga Besar Bidang PAUD & PNF Dan Bidang PTK",
   title: "Selamatan Khitanan",
   childName: "Bara Agustry Nugroho",
   familyName: "Keluarga Bapak Harun",
